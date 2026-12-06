@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-05T21:19:45.679Z",
+  "capturedAt": "2026-12-06T21:20:31.059Z",
   "events": [
     {
       "title": "Holidays in Hawaii",
@@ -273,7 +273,7 @@
       "title": "Environmental Education Center Open House",
       "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Environmental-Education-Center-Open-House",
       "location": "McClellan Ranch Preserve, 22221 McClellan Road, 95014",
-      "summary": "Environmental Education Center Open House Next date: Saturday, December 05, 2026 | 11:00 AM to 03:00 PM Drop by the Environmental Education Center (EEC) at McClellan Ranch Preserve every Saturday from 11 a.m. to 3 p.m. for family fun and discovery. Meet the City's animal ambassadors, explore local wildlife, engage with preserve staff and park rangers, and enjoy hands-on activities that bring natur",
+      "summary": "Environmental Education Center Open House Next date: Saturday, December 12, 2026 | 11:00 AM to 03:00 PM Drop by the Environmental Education Center (EEC) at McClellan Ranch Preserve every Saturday from 11 a.m. to 3 p.m. for family fun and discovery. Meet the City's animal ambassadors, explore local wildlife, engage with preserve staff and park rangers, and enjoy hands-on activities that bring natur",
       "occurrences": [
         {
           "date": "2026-07-04",
@@ -687,6 +687,45 @@
       "stale": true
     },
     {
+      "title": "Free Shakespeare in the Park Event",
+      "url": "https://www.cupertino.gov/Parks-Recreation/Events/Free-Shakespeare-in-the-Park/Free-Shakespeare-in-the-Park-Event",
+      "location": "Memorial Park Amphitheater, 21163 Anton Way, 95014",
+      "summary": "Free Shakespeare in the Park Event Free Shakespeare in the Park brings you Anthony and Cleopatra directed by Katja Rivera. Set against the backdrop of the Roman Empire and Egypt, For show details, Anthony and Cleopatra examines the conflict between duty and desire, and the impact of personal relationships. Visit sfshakes.org . When Saturday, July 25, 2026 | 06:00 PM - 08:30 PM Sunday, July 26, 202",
+      "occurrences": [
+        {
+          "date": "2026-07-25",
+          "start": "18:00",
+          "end": "20:30"
+        },
+        {
+          "date": "2026-07-26",
+          "start": "18:00",
+          "end": "20:30"
+        },
+        {
+          "date": "2026-08-01",
+          "start": "18:00",
+          "end": "20:30"
+        },
+        {
+          "date": "2026-08-02",
+          "start": "18:00",
+          "end": "20:30"
+        },
+        {
+          "date": "2026-08-08",
+          "start": "18:00",
+          "end": "20:30"
+        },
+        {
+          "date": "2026-08-09",
+          "start": "18:00",
+          "end": "20:30"
+        }
+      ],
+      "stale": true
+    },
+    {
       "title": "Movies in the Park",
       "url": "https://www.cupertino.gov/Parks-Recreation/Events/Movies-in-the-Park/Movies-in-the-Park-Event",
       "location": "Creekside Park, 10455 Miller Avenue, Cupertino, CA, 95014",
@@ -797,7 +836,7 @@
           "end": "11:30"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Signing Santa",
