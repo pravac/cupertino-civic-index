@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-13T05:15:46.244Z",
+  "capturedAt": "2026-12-14T04:26:02.305Z",
   "events": [
     {
       "title": "Holidays in Hawaii",
@@ -850,21 +850,7 @@
           "end": "12:00"
         }
       ],
-      "stale": false
-    },
-    {
-      "title": "Cupertino Café",
-      "url": "https://www.cupertino.gov/Parks-Recreation/Events/Cupertino-Café",
-      "location": "Quinlan Community Center, 10185 N Stelling Road, 95014",
-      "summary": "Cupertino Café Next date: Sunday, December 13, 2026 | 03:00 PM to 08:00 PM Teens, need a productive place to study? The Youth Activity Board is opening the Quinlan Community Center's banquet hall for a special teen study space. Enjoy free Panda Express, snacks, and coffee while you settle in and prepare for exams. When you're ready for a break, unwind with recreational games and calming activities",
-      "occurrences": [
-        {
-          "date": "2026-12-13",
-          "start": "15:00",
-          "end": "20:00"
-        }
-      ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Cupertino Spelling Bee",
